@@ -1,0 +1,560 @@
+
+llimpe@LLIMPEGA UCRT64 /E/emuladores/bsnes_source
+$ make -j4 -C bsnes local=false
+make: Entering directory '/E/emuladores/bsnes_source/bsnes'
+Compiling hiro/hiro.cpp ...
+Compiling target-bsnes/resource/bsnes.rc ...
+Compiling ../ruby/ruby.cpp ...
+Compiling ../libco/libco.c ...
+Compiling emulator/emulator.cpp ...
+Compiling filter/filter.cpp ...
+Compiling lzma/lzma.cpp ...
+In file included from ../nall/string.hpp:362,
+                 from ../nall/windows/registry.hpp:4,
+                 from ../hiro/core/../windows/header.hpp:12,
+                 from ../hiro/core/core.cpp:4,
+                 from ../hiro/hiro.cpp:5:
+../nall/string/markup/bml.hpp: In function 'nall::Markup::Node nall::BML::unserialize(const nall::string&, nall::string_view)':
+../nall/string/markup/bml.hpp:153:31: warning: casting 'nall::BML::SharedNode' {aka 'nall::shared_pointer<nall::BML::ManagedNode>'} to 'nall::Markup::SharedNode&' {aka 'nall::shared_pointer<nall::Markup::Manage
+dNode>&'} does not use 'nall::shared_pointer<T>::shared_pointer(const nall::shared_pointer<U>&) [with U = nall::BML::ManagedNode; <template-parameter-2-2> = void; T = nall::Markup::ManagedNode]' [-Wcast-user-de
+fined]
+  153 |   return (Markup::SharedNode&)node;
+      |                               ^~~~
+In file included from ../nall/string.hpp:362,
+                 from ../nall/inode.hpp:7,
+                 from ../nall/file-buffer.hpp:6,
+                 from ../nall/file.hpp:3,
+                 from ../nall/directory.hpp:3,
+                 from ../ruby/ruby.hpp:4,
+                 from ../ruby/ruby.cpp:1:
+../nall/string/markup/bml.hpp: In function 'nall::Markup::Node nall::BML::unserialize(const nall::string&, nall::string_view)':
+../nall/string/markup/bml.hpp:153:31: warning: casting 'nall::BML::SharedNode' {aka 'nall::shared_pointer<nall::BML::ManagedNode>'} to 'nall::Markup::SharedNode&' {aka 'nall::shared_pointer<nall::Markup::Manage
+dNode>&'} does not use 'nall::shared_pointer<T>::shared_pointer(const nall::shared_pointer<U>&) [with U = nall::BML::ManagedNode; <template-parameter-2-2> = void; T = nall::Markup::ManagedNode]' [-Wcast-user-de
+fined]
+  153 |   return (Markup::SharedNode&)node;
+      |                               ^~~~
+../nall/string/markup/bml.hpp: In function 'nall::Markup::Node nall::BML::unserialize(const nall::string&, nall::string_view)':
+../nall/string/markup/bml.hpp:153:31: warning: casting 'nall::BML::SharedNode' {aka 'nall::shared_pointer<nall::BML::ManagedNode>'} to 'nall::Markup::SharedNode&' {aka 'nall::shared_pointer<nall::Markup::Manage
+dNode>&'} does not use 'nall::shared_pointer<T>::shared_pointer(const nall::shared_pointer<U>&) [with U = nall::BML::ManagedNode; <template-parameter-2-2> = void; T = nall::Markup::ManagedNode]' [-Wcast-user-de
+fined]
+  153 |   return (Markup::SharedNode&)node;
+      |                               ^~~~
+In file included from ../nall/string.hpp:362,
+                 from ../nall/chrono.hpp:4,
+                 from ./emulator/emulator.hpp:8,
+                 from filter/filter.cpp:1:
+../nall/string/markup/bml.hpp: In function 'nall::Markup::Node nall::BML::unserialize(const nall::string&, nall::string_view)':
+../nall/string/markup/bml.hpp:153:31: warning: casting 'nall::BML::SharedNode' {aka 'nall::shared_pointer<nall::BML::ManagedNode>'} to 'nall::Markup::SharedNode&' {aka 'nall::shared_pointer<nall::Markup::Manage
+dNode>&'} does not use 'nall::shared_pointer<T>::shared_pointer(const nall::shared_pointer<U>&) [with U = nall::BML::ManagedNode; <template-parameter-2-2> = void; T = nall::Markup::ManagedNode]' [-Wcast-user-de
+fined]
+  153 |   return (Markup::SharedNode&)node;
+      |                               ^~~~
+In file included from ../nall/string.hpp:362,
+                 from ../nall/chrono.hpp:4,
+                 from ./emulator/emulator.hpp:8,
+                 from lzma/lzma.cpp:1:
+../nall/string/markup/bml.hpp: In function 'nall::Markup::Node nall::BML::unserialize(const nall::string&, nall::string_view)':
+../nall/string/markup/bml.hpp:153:31: warning: casting 'nall::BML::SharedNode' {aka 'nall::shared_pointer<nall::BML::ManagedNode>'} to 'nall::Markup::SharedNode&' {aka 'nall::shared_pointer<nall::Markup::Manage
+dNode>&'} does not use 'nall::shared_pointer<T>::shared_pointer(const nall::shared_pointer<U>&) [with U = nall::BML::ManagedNode; <template-parameter-2-2> = void; T = nall::Markup::ManagedNode]' [-Wcast-user-de
+fined]
+  153 |   return (Markup::SharedNode&)node;
+      |                               ^~~~
+In file included from ../nall/string.hpp:362,
+                 from ../nall/chrono.hpp:4,
+                 from ./emulator/emulator.hpp:8,
+                 from ./sfc/sfc.hpp:13,
+                 from sfc/interface/interface.cpp:1:
+../nall/string/markup/bml.hpp: In function 'nall::Markup::Node nall::BML::unserialize(const nall::string&, nall::string_view)':
+../nall/string/markup/bml.hpp:153:31: warning: casting 'nall::BML::SharedNode' {aka 'nall::shared_pointer<nall::BML::ManagedNode>'} to 'nall::Markup::SharedNode&' {aka 'nall::shared_pointer<nall::Markup::Manage
+dNode>&'} does not use 'nall::shared_pointer<T>::shared_pointer(const nall::shared_pointer<U>&) [with U = nall::BML::ManagedNode; <template-parameter-2-2> = void; T = nall::Markup::ManagedNode]' [-Wcast-user-de
+fined]
+  153 |   return (Markup::SharedNode&)node;
+      |                               ^~~~
+Compiling sfc/controller/controller.cpp ...
+In file included from ../nall/string.hpp:362,
+                 from ../nall/chrono.hpp:4,
+                 from ./emulator/emulator.hpp:8,
+                 from ./sfc/sfc.hpp:13,
+                 from sfc/system/system.cpp:1:
+../nall/string/markup/bml.hpp: In function 'nall::Markup::Node nall::BML::unserialize(const nall::string&, nall::string_view)':
+../nall/string/markup/bml.hpp:153:31: warning: casting 'nall::BML::SharedNode' {aka 'nall::shared_pointer<nall::BML::ManagedNode>'} to 'nall::Markup::SharedNode&' {aka 'nall::shared_pointer<nall::Markup::Manage
+dNode>&'} does not use 'nall::shared_pointer<T>::shared_pointer(const nall::shared_pointer<U>&) [with U = nall::BML::ManagedNode; <template-parameter-2-2> = void; T = nall::Markup::ManagedNode]' [-Wcast-user-de
+fined]
+  153 |   return (Markup::SharedNode&)node;
+      |                               ^~~~
+Compiling sfc/cartridge/cartridge.cpp ...
+Compiling sfc/memory/memory.cpp ...
+Compiling sfc/cpu/cpu.cpp ...
+In file included from ../nall/string.hpp:362,
+                 from ../nall/chrono.hpp:4,
+                 from ./emulator/emulator.hpp:8,
+                 from ./sfc/sfc.hpp:13,
+                 from sfc/controller/controller.cpp:1:
+../nall/string/markup/bml.hpp: In function 'nall::Markup::Node nall::BML::unserialize(const nall::string&, nall::string_view)':
+../nall/string/markup/bml.hpp:153:31: warning: casting 'nall::BML::SharedNode' {aka 'nall::shared_pointer<nall::BML::ManagedNode>'} to 'nall::Markup::SharedNode&' {aka 'nall::shared_pointer<nall::Markup::Manage
+dNode>&'} does not use 'nall::shared_pointer<T>::shared_pointer(const nall::shared_pointer<U>&) [with U = nall::BML::ManagedNode; <template-parameter-2-2> = void; T = nall::Markup::ManagedNode]' [-Wcast-user-de
+fined]
+  153 |   return (Markup::SharedNode&)node;
+      |                               ^~~~
+In file included from ../nall/string.hpp:362,
+                 from ../nall/chrono.hpp:4,
+                 from ./emulator/emulator.hpp:8,
+                 from ./sfc/sfc.hpp:13,
+                 from sfc/cartridge/cartridge.cpp:1:
+../nall/string/markup/bml.hpp: In function 'nall::Markup::Node nall::BML::unserialize(const nall::string&, nall::string_view)':
+../nall/string/markup/bml.hpp:153:31: warning: casting 'nall::BML::SharedNode' {aka 'nall::shared_pointer<nall::BML::ManagedNode>'} to 'nall::Markup::SharedNode&' {aka 'nall::shared_pointer<nall::Markup::Manage
+dNode>&'} does not use 'nall::shared_pointer<T>::shared_pointer(const nall::shared_pointer<U>&) [with U = nall::BML::ManagedNode; <template-parameter-2-2> = void; T = nall::Markup::ManagedNode]' [-Wcast-user-de
+fined]
+  153 |   return (Markup::SharedNode&)node;
+      |                               ^~~~
+In file included from ../nall/string.hpp:362,
+                 from ../nall/chrono.hpp:4,
+                 from ./emulator/emulator.hpp:8,
+                 from ./sfc/sfc.hpp:13,
+                 from sfc/memory/memory.cpp:1:
+../nall/string/markup/bml.hpp: In function 'nall::Markup::Node nall::BML::unserialize(const nall::string&, nall::string_view)':
+../nall/string/markup/bml.hpp:153:31: warning: casting 'nall::BML::SharedNode' {aka 'nall::shared_pointer<nall::BML::ManagedNode>'} to 'nall::Markup::SharedNode&' {aka 'nall::shared_pointer<nall::Markup::Manage
+dNode>&'} does not use 'nall::shared_pointer<T>::shared_pointer(const nall::shared_pointer<U>&) [with U = nall::BML::ManagedNode; <template-parameter-2-2> = void; T = nall::Markup::ManagedNode]' [-Wcast-user-de
+fined]
+  153 |   return (Markup::SharedNode&)node;
+      |                               ^~~~
+Compiling sfc/smp/smp.cpp ...
+Compiling sfc/dsp/dsp.cpp ...
+In file included from ../nall/string.hpp:362,
+                 from ../nall/chrono.hpp:4,
+                 from ./emulator/emulator.hpp:8,
+                 from ./sfc/sfc.hpp:13,
+                 from sfc/cpu/cpu.cpp:1:
+../nall/string/markup/bml.hpp: In function 'nall::Markup::Node nall::BML::unserialize(const nall::string&, nall::string_view)':
+../nall/string/markup/bml.hpp:153:31: warning: casting 'nall::BML::SharedNode' {aka 'nall::shared_pointer<nall::BML::ManagedNode>'} to 'nall::Markup::SharedNode&' {aka 'nall::shared_pointer<nall::Markup::Manage
+dNode>&'} does not use 'nall::shared_pointer<T>::shared_pointer(const nall::shared_pointer<U>&) [with U = nall::BML::ManagedNode; <template-parameter-2-2> = void; T = nall::Markup::ManagedNode]' [-Wcast-user-de
+fined]
+  153 |   return (Markup::SharedNode&)node;
+      |                               ^~~~
+In file included from ../nall/string.hpp:362,
+                 from ../nall/chrono.hpp:4,
+                 from ./emulator/emulator.hpp:8,
+                 from ./sfc/sfc.hpp:13,
+                 from sfc/smp/smp.cpp:1:
+../nall/string/markup/bml.hpp: In function 'nall::Markup::Node nall::BML::unserialize(const nall::string&, nall::string_view)':
+../nall/string/markup/bml.hpp:153:31: warning: casting 'nall::BML::SharedNode' {aka 'nall::shared_pointer<nall::BML::ManagedNode>'} to 'nall::Markup::SharedNode&' {aka 'nall::shared_pointer<nall::Markup::Manage
+dNode>&'} does not use 'nall::shared_pointer<T>::shared_pointer(const nall::shared_pointer<U>&) [with U = nall::BML::ManagedNode; <template-parameter-2-2> = void; T = nall::Markup::ManagedNode]' [-Wcast-user-de
+fined]
+  153 |   return (Markup::SharedNode&)node;
+      |                               ^~~~
+Compiling sfc/ppu/ppu.cpp ...
+Compiling sfc/ppu-fast/ppu.cpp ...
+In file included from ../nall/string.hpp:362,
+                 from ../nall/chrono.hpp:4,
+                 from ./emulator/emulator.hpp:8,
+                 from ./sfc/sfc.hpp:13,
+                 from sfc/dsp/dsp.cpp:1:
+../nall/string/markup/bml.hpp: In function 'nall::Markup::Node nall::BML::unserialize(const nall::string&, nall::string_view)':
+../nall/string/markup/bml.hpp:153:31: warning: casting 'nall::BML::SharedNode' {aka 'nall::shared_pointer<nall::BML::ManagedNode>'} to 'nall::Markup::SharedNode&' {aka 'nall::shared_pointer<nall::Markup::Manage
+dNode>&'} does not use 'nall::shared_pointer<T>::shared_pointer(const nall::shared_pointer<U>&) [with U = nall::BML::ManagedNode; <template-parameter-2-2> = void; T = nall::Markup::ManagedNode]' [-Wcast-user-de
+fined]
+  153 |   return (Markup::SharedNode&)node;
+      |                               ^~~~
+Compiling sfc/expansion/expansion.cpp ...
+Compiling sfc/coprocessor/coprocessor.cpp ...
+In file included from ../nall/string.hpp:362,
+                 from ../nall/chrono.hpp:4,
+                 from ./emulator/emulator.hpp:8,
+                 from ./sfc/sfc.hpp:13,
+                 from sfc/ppu/ppu.cpp:1:
+../nall/string/markup/bml.hpp: In function 'nall::Markup::Node nall::BML::unserialize(const nall::string&, nall::string_view)':
+../nall/string/markup/bml.hpp:153:31: warning: casting 'nall::BML::SharedNode' {aka 'nall::shared_pointer<nall::BML::ManagedNode>'} to 'nall::Markup::SharedNode&' {aka 'nall::shared_pointer<nall::Markup::Manage
+dNode>&'} does not use 'nall::shared_pointer<T>::shared_pointer(const nall::shared_pointer<U>&) [with U = nall::BML::ManagedNode; <template-parameter-2-2> = void; T = nall::Markup::ManagedNode]' [-Wcast-user-de
+fined]
+  153 |   return (Markup::SharedNode&)node;
+      |                               ^~~~
+In file included from ../nall/string.hpp:362,
+                 from ../nall/chrono.hpp:4,
+                 from ./emulator/emulator.hpp:8,
+                 from ./sfc/sfc.hpp:13,
+                 from sfc/ppu-fast/ppu.cpp:1:
+../nall/string/markup/bml.hpp: In function 'nall::Markup::Node nall::BML::unserialize(const nall::string&, nall::string_view)':
+../nall/string/markup/bml.hpp:153:31: warning: casting 'nall::BML::SharedNode' {aka 'nall::shared_pointer<nall::BML::ManagedNode>'} to 'nall::Markup::SharedNode&' {aka 'nall::shared_pointer<nall::Markup::Manage
+dNode>&'} does not use 'nall::shared_pointer<T>::shared_pointer(const nall::shared_pointer<U>&) [with U = nall::BML::ManagedNode; <template-parameter-2-2> = void; T = nall::Markup::ManagedNode]' [-Wcast-user-de
+fined]
+  153 |   return (Markup::SharedNode&)node;
+      |                               ^~~~
+In file included from ../nall/string.hpp:362,
+                 from ../nall/chrono.hpp:4,
+                 from ./emulator/emulator.hpp:8,
+                 from ./sfc/sfc.hpp:13,
+                 from sfc/expansion/expansion.cpp:1:
+../nall/string/markup/bml.hpp: In function 'nall::Markup::Node nall::BML::unserialize(const nall::string&, nall::string_view)':
+../nall/string/markup/bml.hpp:153:31: warning: casting 'nall::BML::SharedNode' {aka 'nall::shared_pointer<nall::BML::ManagedNode>'} to 'nall::Markup::SharedNode&' {aka 'nall::shared_pointer<nall::Markup::Manage
+dNode>&'} does not use 'nall::shared_pointer<T>::shared_pointer(const nall::shared_pointer<U>&) [with U = nall::BML::ManagedNode; <template-parameter-2-2> = void; T = nall::Markup::ManagedNode]' [-Wcast-user-de
+fined]
+  153 |   return (Markup::SharedNode&)node;
+      |                               ^~~~
+Compiling sfc/slot/slot.cpp ...
+Compiling gb/Core/apu.c ...
+In file included from ../nall/string.hpp:362,
+                 from ../nall/chrono.hpp:4,
+                 from ./emulator/emulator.hpp:8,
+                 from ./sfc/sfc.hpp:13,
+                 from ./sfc/coprocessor/icd/icd.cpp:1,
+                 from sfc/coprocessor/coprocessor.cpp:1:
+../nall/string/markup/bml.hpp: In function 'nall::Markup::Node nall::BML::unserialize(const nall::string&, nall::string_view)':
+../nall/string/markup/bml.hpp:153:31: warning: casting 'nall::BML::SharedNode' {aka 'nall::shared_pointer<nall::BML::ManagedNode>'} to 'nall::Markup::SharedNode&' {aka 'nall::shared_pointer<nall::Markup::Manage
+dNode>&'} does not use 'nall::shared_pointer<T>::shared_pointer(const nall::shared_pointer<U>&) [with U = nall::BML::ManagedNode; <template-parameter-2-2> = void; T = nall::Markup::ManagedNode]' [-Wcast-user-de
+fined]
+  153 |   return (Markup::SharedNode&)node;
+      |                               ^~~~
+In file included from ../nall/string.hpp:362,
+                 from ../nall/chrono.hpp:4,
+                 from ./emulator/emulator.hpp:8,
+                 from ./sfc/sfc.hpp:13,
+                 from ./sfc/slot/bsmemory/bsmemory.cpp:1,
+                 from sfc/slot/slot.cpp:1:
+../nall/string/markup/bml.hpp: In function 'nall::Markup::Node nall::BML::unserialize(const nall::string&, nall::string_view)':
+../nall/string/markup/bml.hpp:153:31: warning: casting 'nall::BML::SharedNode' {aka 'nall::shared_pointer<nall::BML::ManagedNode>'} to 'nall::Markup::SharedNode&' {aka 'nall::shared_pointer<nall::Markup::Manage
+dNode>&'} does not use 'nall::shared_pointer<T>::shared_pointer(const nall::shared_pointer<U>&) [with U = nall::BML::ManagedNode; <template-parameter-2-2> = void; T = nall::Markup::ManagedNode]' [-Wcast-user-de
+fined]
+  153 |   return (Markup::SharedNode&)node;
+      |                               ^~~~
+Compiling gb/Core/camera.c ...
+gb/Core/apu.c: In function 'GB_apu_is_DAC_enabled':
+gb/Core/apu.c:150:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  150 | }
+      | ^
+gb/Core/apu.c: In function 'GB_apu_init':
+gb/Core/apu.c:1018:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+ 1018 | }
+      | ^
+gb/Core/apu.c: In function 'GB_apu_write':
+gb/Core/apu.c:1778:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+ 1778 | }
+      | ^
+gb/Core/apu.c: In function 'GB_apu_run':
+gb/Core/apu.c:1002:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+ 1002 | }
+      | ^
+gb/Core/apu.c: In function 'GB_apu_div_event':
+gb/Core/apu.c:693:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  693 | }
+      | ^
+gb/Core/apu.c: In function 'GB_apu_div_secondary_event':
+gb/Core/apu.c:716:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  716 | }
+      | ^
+gb/Core/apu.c: In function 'GB_apu_read':
+gb/Core/apu.c:1062:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+ 1062 | }
+      | ^
+Compiling gb/Core/rumble.c ...
+gb/Core/camera.c: In function 'GB_camera_read_image':
+gb/Core/camera.c:109:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  109 | }
+      | ^
+gb/Core/camera.c: In function 'GB_camera_write_register':
+gb/Core/camera.c:170:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  170 | }
+      | ^
+gb/Core/camera.c: In function 'GB_camera_read_register':
+gb/Core/camera.c:177:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  177 | }
+      | ^
+Compiling gb/Core/display.c ...
+gb/Core/rumble.c: In function 'GB_handle_rumble':
+gb/Core/rumble.c:57:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+   57 | }
+      | ^
+Compiling gb/Core/gb.c ...
+gb/Core/display.c: In function 'GB_update_dmg_palette':
+gb/Core/display.c:30:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+   30 | }
+      | ^
+gb/Core/display.c: In function 'GB_display_vblank':
+gb/Core/display.c:312:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  312 | }
+      | ^
+gb/Core/display.c: In function 'GB_palette_changed':
+gb/Core/display.c:484:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  484 | }
+      | ^
+gb/Core/display.c: In function 'GB_STAT_update':
+gb/Core/display.c:560:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  560 | }
+      | ^
+gb/Core/display.c: In function 'GB_lcd_off':
+gb/Core/display.c:593:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  593 | }
+      | ^
+gb/Core/display.c: In function 'GB_update_wx_glitch':
+gb/Core/display.c:914:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  914 | }
+      | ^
+gb/Core/display.c: In function 'GB_display_run':
+gb/Core/display.c:2251:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+ 2251 | }
+      | ^
+Compiling gb/Core/joypad.c ...
+gb/Core/gb.c: In function 'GB_borrow_sgb_border':
+gb/Core/gb.c:307:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  307 | }
+      | ^
+gb/Core/gb.c: In function 'GB_update_clock_rate':
+gb/Core/gb.c:1937:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+ 1937 | }
+      | ^
+Compiling gb/Core/mbc.c ...
+gb/Core/joypad.c: In function 'GB_update_joyp':
+gb/Core/joypad.c:144:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  144 | }
+      | ^
+gb/Core/joypad.c: In function 'GB_joypad_run':
+gb/Core/joypad.c:245:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  245 | }
+      | ^
+gb/Core/joypad.c: In function 'GB_update_faux_analog':
+gb/Core/joypad.c:333:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  333 | }
+      | ^
+Compiling gb/Core/memory.c ...
+Compiling gb/Core/printer.c ...
+gb/Core/mbc.c: In function 'GB_update_mbc_mappings':
+gb/Core/mbc.c:155:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  155 | }
+      | ^
+gb/Core/mbc.c: In function 'GB_configure_cart':
+gb/Core/mbc.c:268:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  268 | }
+      | ^
+gb/Core/mbc.c: In function 'GB_reset_mbc':
+gb/Core/mbc.c:292:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  292 | }
+      | ^
+gb/Core/mbc.c: At top level:
+gb/Core/mbc.c:292:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+Compiling gb/Core/random.c ...
+gb/Core/memory.c: In function 'GB_trigger_oam_bug':
+gb/Core/memory.c:109:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  109 | }
+      | ^
+Compiling gb/Core/rewind.c ...
+gb/Core/random.c: In function 'GB_random':
+gb/Core/random.c:14:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+   14 | }
+      | ^
+gb/Core/random.c: In function 'GB_random32':
+gb/Core/random.c:20:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+   20 | }
+      | ^
+gb/Core/memory.c: In function 'GB_read_oam':
+gb/Core/memory.c:538:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  538 | }
+      | ^
+gb/Core/memory.c: In function 'GB_is_dma_active':
+gb/Core/memory.c:1852:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+ 1852 | }
+      | ^
+gb/Core/memory.c: In function 'GB_dma_run':
+gb/Core/memory.c:1892:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+ 1892 | }
+      | ^
+gb/Core/memory.c: In function 'GB_hdma_run':
+gb/Core/memory.c:1961:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+ 1961 | }
+      | ^
+Compiling gb/Core/save_state.c ...
+Compiling gb/Core/sgb.c ...
+Compiling gb/Core/sm83_cpu.c ...
+gb/Core/save_state.c: In function 'GB_is_save_state':
+gb/Core/save_state.c:1531:14: warning: overflow in conversion from 'long long unsigned int' to 'long int' changes value from '18446744073709551612' to '-4' [-Woverflow]
+ 1531 |     fseek(f, -sizeof(magic), SEEK_END);
+      |              ^~~~~~~~~~~~~~
+gb/Core/rewind.c: In function 'GB_rewind_push':
+gb/Core/rewind.c:162:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  162 | }
+      | ^
+gb/Core/rewind.c: In function 'GB_rewind_invalidate_for_backstepping':
+gb/Core/rewind.c:234:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  234 | }
+      | ^
+Compiling gb/Core/timing.c ...
+gb/Core/sgb.c: In function 'GB_sgb_write':
+gb/Core/sgb.c:513:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  513 | }
+      | ^
+gb/Core/save_state.c: In function 'GB_get_save_state_size_no_bess':
+gb/Core/save_state.c:291:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  291 | }
+      | ^
+gb/Core/save_state.c: In function 'GB_save_state_to_buffer_no_bess':
+gb/Core/save_state.c:894:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  894 | }
+      | ^
+Compiling processor/arm7tdmi/arm7tdmi.cpp ...
+gb/Core/sgb.c: In function 'GB_sgb_render':
+gb/Core/sgb.c:798:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  798 | }
+      | ^
+gb/Core/sgb.c: In function 'GB_sgb_load_default_data':
+gb/Core/sgb.c:832:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  832 | }
+      | ^
+Compiling processor/spc700/spc700.cpp ...
+gb/Core/sm83_cpu.c: In function 'GB_cpu_run':
+gb/Core/sm83_cpu.c:1719:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+ 1719 | }
+      | ^
+Compiling processor/wdc65816/wdc65816.cpp ...
+gb/Core/timing.c: In function 'GB_timing_sync_turbo':
+gb/Core/timing.c:56:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+   56 | }
+      | ^
+gb/Core/timing.c: In function 'GB_timing_sync':
+gb/Core/timing.c:103:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  103 | }
+      | ^
+gb/Core/timing.c: In function 'GB_serial_master_edge':
+gb/Core/timing.c:231:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  231 | }
+      | ^
+gb/Core/timing.c: In function 'GB_set_internal_div_counter':
+gb/Core/timing.c:258:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  258 | }
+      | ^
+gb/Core/timing.c: In function 'GB_rtc_set_time':
+gb/Core/timing.c:378:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  378 | }
+      | ^
+gb/Core/timing.c: In function 'GB_advance_cycles':
+gb/Core/timing.c:516:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  516 | }
+      | ^
+gb/Core/timing.c: In function 'GB_emulate_timer_glitch':
+gb/Core/timing.c:538:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+  538 | }
+      | ^
+Compiling target-bsnes/bsnes.cpp ...
+In file included from ../nall/string.hpp:362,
+                 from ../nall/chrono.hpp:4,
+                 from ./emulator/emulator.hpp:8,
+                 from ./processor/processor.hpp:3,
+                 from processor/arm7tdmi/arm7tdmi.cpp:1:
+../nall/string/markup/bml.hpp: In function 'nall::Markup::Node nall::BML::unserialize(const nall::string&, nall::string_view)':
+../nall/string/markup/bml.hpp:153:31: warning: casting 'nall::BML::SharedNode' {aka 'nall::shared_pointer<nall::BML::ManagedNode>'} to 'nall::Markup::SharedNode&' {aka 'nall::shared_pointer<nall::Markup::Manage
+dNode>&'} does not use 'nall::shared_pointer<T>::shared_pointer(const nall::shared_pointer<U>&) [with U = nall::BML::ManagedNode; <template-parameter-2-2> = void; T = nall::Markup::ManagedNode]' [-Wcast-user-de
+fined]
+  153 |   return (Markup::SharedNode&)node;
+      |                               ^~~~
+In file included from ../nall/string.hpp:362,
+                 from ../nall/chrono.hpp:4,
+                 from ./emulator/emulator.hpp:8,
+                 from ./processor/processor.hpp:3,
+                 from processor/spc700/spc700.cpp:1:
+../nall/string/markup/bml.hpp: In function 'nall::Markup::Node nall::BML::unserialize(const nall::string&, nall::string_view)':
+../nall/string/markup/bml.hpp:153:31: warning: casting 'nall::BML::SharedNode' {aka 'nall::shared_pointer<nall::BML::ManagedNode>'} to 'nall::Markup::SharedNode&' {aka 'nall::shared_pointer<nall::Markup::Manage
+dNode>&'} does not use 'nall::shared_pointer<T>::shared_pointer(const nall::shared_pointer<U>&) [with U = nall::BML::ManagedNode; <template-parameter-2-2> = void; T = nall::Markup::ManagedNode]' [-Wcast-user-de
+fined]
+  153 |   return (Markup::SharedNode&)node;
+      |                               ^~~~
+In file included from ../nall/string.hpp:362,
+                 from ../nall/chrono.hpp:4,
+                 from ./emulator/emulator.hpp:8,
+                 from ./processor/processor.hpp:3,
+                 from processor/wdc65816/wdc65816.cpp:1:
+../nall/string/markup/bml.hpp: In function 'nall::Markup::Node nall::BML::unserialize(const nall::string&, nall::string_view)':
+../nall/string/markup/bml.hpp:153:31: warning: casting 'nall::BML::SharedNode' {aka 'nall::shared_pointer<nall::BML::ManagedNode>'} to 'nall::Markup::SharedNode&' {aka 'nall::shared_pointer<nall::Markup::Manage
+dNode>&'} does not use 'nall::shared_pointer<T>::shared_pointer(const nall::shared_pointer<U>&) [with U = nall::BML::ManagedNode; <template-parameter-2-2> = void; T = nall::Markup::ManagedNode]' [-Wcast-user-de
+fined]
+  153 |   return (Markup::SharedNode&)node;
+      |                               ^~~~
+Compiling target-bsnes/program/program.cpp ...
+In file included from ../nall/string.hpp:362,
+                 from ../nall/inode.hpp:7,
+                 from ../nall/file-buffer.hpp:6,
+                 from ../nall/file.hpp:3,
+                 from ../nall/directory.hpp:3,
+                 from ../ruby/ruby.hpp:4,
+                 from target-bsnes/bsnes.hpp:1,
+                 from target-bsnes/bsnes.cpp:1:
+../nall/string/markup/bml.hpp: In function 'nall::Markup::Node nall::BML::unserialize(const nall::string&, nall::string_view)':
+../nall/string/markup/bml.hpp:153:31: warning: casting 'nall::BML::SharedNode' {aka 'nall::shared_pointer<nall::BML::ManagedNode>'} to 'nall::Markup::SharedNode&' {aka 'nall::shared_pointer<nall::Markup::Manage
+dNode>&'} does not use 'nall::shared_pointer<T>::shared_pointer(const nall::shared_pointer<U>&) [with U = nall::BML::ManagedNode; <template-parameter-2-2> = void; T = nall::Markup::ManagedNode]' [-Wcast-user-de
+fined]
+  153 |   return (Markup::SharedNode&)node;
+      |                               ^~~~
+Compiling target-bsnes/input/input.cpp ...
+Compiling target-bsnes/presentation/presentation.cpp ...
+Compiling target-bsnes/settings/settings.cpp ...
+In file included from ../nall/string.hpp:362,
+                 from ../nall/inode.hpp:7,
+                 from ../nall/file-buffer.hpp:6,
+                 from ../nall/file.hpp:3,
+                 from ../nall/directory.hpp:3,
+                 from ../ruby/ruby.hpp:4,
+                 from target-bsnes/input/../bsnes.hpp:1,
+                 from target-bsnes/input/input.cpp:1:
+../nall/string/markup/bml.hpp: In function 'nall::Markup::Node nall::BML::unserialize(const nall::string&, nall::string_view)':
+../nall/string/markup/bml.hpp:153:31: warning: casting 'nall::BML::SharedNode' {aka 'nall::shared_pointer<nall::BML::ManagedNode>'} to 'nall::Markup::SharedNode&' {aka 'nall::shared_pointer<nall::Markup::Manage
+dNode>&'} does not use 'nall::shared_pointer<T>::shared_pointer(const nall::shared_pointer<U>&) [with U = nall::BML::ManagedNode; <template-parameter-2-2> = void; T = nall::Markup::ManagedNode]' [-Wcast-user-de
+fined]
+  153 |   return (Markup::SharedNode&)node;
+      |                               ^~~~
+In file included from ../nall/string.hpp:362,
+                 from ../nall/inode.hpp:7,
+                 from ../nall/file-buffer.hpp:6,
+                 from ../nall/file.hpp:3,
+                 from ../nall/directory.hpp:3,
+                 from ../ruby/ruby.hpp:4,
+                 from target-bsnes/program/../bsnes.hpp:1,
+                 from target-bsnes/program/program.cpp:1:
+../nall/string/markup/bml.hpp: In function 'nall::Markup::Node nall::BML::unserialize(const nall::string&, nall::string_view)':
+../nall/string/markup/bml.hpp:153:31: warning: casting 'nall::BML::SharedNode' {aka 'nall::shared_pointer<nall::BML::ManagedNode>'} to 'nall::Markup::SharedNode&' {aka 'nall::shared_pointer<nall::Markup::Manage
+dNode>&'} does not use 'nall::shared_pointer<T>::shared_pointer(const nall::shared_pointer<U>&) [with U = nall::BML::ManagedNode; <template-parameter-2-2> = void; T = nall::Markup::ManagedNode]' [-Wcast-user-de
+fined]
+  153 |   return (Markup::SharedNode&)node;
+      |                               ^~~~
+In file included from ../nall/string.hpp:362,
+                 from ../nall/inode.hpp:7,
+                 from ../nall/file-buffer.hpp:6,
+                 from ../nall/file.hpp:3,
+                 from ../nall/directory.hpp:3,
+                 from ../ruby/ruby.hpp:4,
+                 from target-bsnes/presentation/../bsnes.hpp:1,
+                 from target-bsnes/presentation/presentation.cpp:1:
+../nall/string/markup/bml.hpp: In function 'nall::Markup::Node nall::BML::unserialize(const nall::string&, nall::string_view)':
+../nall/string/markup/bml.hpp:153:31: warning: casting 'nall::BML::SharedNode' {aka 'nall::shared_pointer<nall::BML::ManagedNode>'} to 'nall::Markup::SharedNode&' {aka 'nall::shared_pointer<nall::Markup::Manage
+dNode>&'} does not use 'nall::shared_pointer<T>::shared_pointer(const nall::shared_pointer<U>&) [with U = nall::BML::ManagedNode; <template-parameter-2-2> = void; T = nall::Markup::ManagedNode]' [-Wcast-user-de
+fined]
+  153 |   return (Markup::SharedNode&)node;
+      |                               ^~~~
+Compiling target-bsnes/tools/tools.cpp ...
+Compiling target-bsnes/resource/resource.cpp ...
+In file included from ../nall/string.hpp:362,
+                 from ../nall/inode.hpp:7,
+                 from ../nall/file-buffer.hpp:6,
+                 from ../nall/file.hpp:3,
+                 from ../nall/directory.hpp:3,
+                 from ../ruby/ruby.hpp:4,
+                 from target-bsnes/settings/../bsnes.hpp:1,
+                 from target-bsnes/settings/settings.cpp:1:
+../nall/string/markup/bml.hpp: In function 'nall::Markup::Node nall::BML::unserialize(const nall::string&, nall::string_view)':
+../nall/string/markup/bml.hpp:153:31: warning: casting 'nall::BML::SharedNode' {aka 'nall::shared_pointer<nall::BML::ManagedNode>'} to 'nall::Markup::SharedNode&' {aka 'nall::shared_pointer<nall::Markup::Manage
+dNode>&'} does not use 'nall::shared_pointer<T>::shared_pointer(const nall::shared_pointer<U>&) [with U = nall::BML::ManagedNode; <template-parameter-2-2> = void; T = nall::Markup::ManagedNode]' [-Wcast-user-de
+fined]
+  153 |   return (Markup::SharedNode&)node;
+      |                               ^~~~
+In file included from ../nall/string.hpp:362,
+                 from ../nall/inode.hpp:7,
+                 from ../nall/file-buffer.hpp:6,
+                 from ../nall/file.hpp:3,
+                 from ../nall/directory.hpp:3,
+                 from ../ruby/ruby.hpp:4,
+                 from target-bsnes/tools/../bsnes.hpp:1,
+                 from target-bsnes/tools/tools.cpp:1:
+../nall/string/markup/bml.hpp: In function 'nall::Markup::Node nall::BML::unserialize(const nall::string&, nall::string_view)':
+../nall/string/markup/bml.hpp:153:31: warning: casting 'nall::BML::SharedNode' {aka 'nall::shared_pointer<nall::BML::ManagedNode>'} to 'nall::Markup::SharedNode&' {aka 'nall::shared_pointer<nall::Markup::Manage
+dNode>&'} does not use 'nall::shared_pointer<T>::shared_pointer(const nall::shared_pointer<U>&) [with U = nall::BML::ManagedNode; <template-parameter-2-2> = void; T = nall::Markup::ManagedNode]' [-Wcast-user-de
+fined]
+  153 |   return (Markup::SharedNode&)node;
+      |                               ^~~~
+Linking out/bsnes ...
+make: Leaving directory '/E/emuladores/bsnes_source/bsnes'
+

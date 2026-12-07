@@ -142,6 +142,7 @@ auto Settings::process(bool load) -> void {
   bind(boolean, "General/ToolTips",          general.toolTips);
   bind(boolean, "General/Crashed",           general.crashed);
   bind(boolean, "General/NativeFileDialogs", general.nativeFileDialogs);
+  bind(boolean, "General/Log",               general.log);
 
   #undef bind
 }

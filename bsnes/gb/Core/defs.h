@@ -29,8 +29,15 @@
 #define __builtin_bswap16(x) ({ typeof(x) _x = (x); _x >> 8 | _x << 8; })
 #endif
 
+#if defined(_WIN32) || defined(_WIN64)
+#define internal
+#else
 #define internal __attribute__((visibility("hidden")))
+#endif
+
+#ifndef noinline
 #define noinline __attribute__((noinline))
+#endif
 
 #if __clang__
 #define unrolled _Pragma("unroll")

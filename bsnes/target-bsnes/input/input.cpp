@@ -276,12 +276,13 @@ auto InputManager::bind() -> void {
   }
 }
 
-auto InputManager::poll() -> void {
+auto InputManager::poll(bool force) -> void {
   if(Application::modal()) return;
 
-  //polling actual hardware devices is time-consuming; skip if poll was called too recently
+  // During mapping, bypass the polling throttle so gamepad button transitions
+  // are delivered immediately instead of waiting for the normal input interval.
   auto thisPoll = chrono::millisecond();
-  if(thisPoll - lastPoll < frequency) return;
+  if(!force && thisPoll - lastPoll < frequency) return;
   lastPoll = thisPoll;
 
   auto devices = input.poll();
@@ -303,7 +304,7 @@ auto InputManager::frame() -> void {
 }
 
 auto InputManager::onChange(shared_pointer<HID::Device> device, uint group, uint input, int16_t oldValue, int16_t newValue) -> void {
-  if(settingsWindow.focused()) {
+  if(settingsWindow.visible()) {
     inputSettings.inputEvent(device, group, input, oldValue, newValue);
     hotkeySettings.inputEvent(device, group, input, oldValue, newValue);
   }

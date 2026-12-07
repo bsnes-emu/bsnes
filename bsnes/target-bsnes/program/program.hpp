@@ -5,6 +5,16 @@ struct Program : Lock, Emulator::Platform {
   auto create() -> void;
   auto main() -> void;
   auto quit() -> void;
+  auto startLog() -> void;
+  auto stopLog() -> void;
+  auto writeLog(string text) -> void;
+
+  bool loggingActive = false;
+  string logLocation;
+  int logDescriptor = -1;
+  int originalStdoutDescriptor = -1;
+  int originalStderrDescriptor = -1;
+  FILE* logFile = nullptr;
 
   //platform.cpp
   auto open(uint id, string name, vfs::file::mode mode, bool required) -> shared_pointer<vfs::file> override;

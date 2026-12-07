@@ -1,0 +1,193 @@
+make: Entering directory '/e/emuladores/bsnes_source/bsnes'
+Compiling hiro/hiro.cpp ...
+Compiling target-bsnes/resource/bsnes.rc ...
+Compiling ../ruby/ruby.cpp ...
+Compiling ../libco/libco.c ...
+Compiling emulator/emulator.cpp ...
+Compiling filter/filter.cpp ...
+Compiling lzma/lzma.cpp ...
+Compiling sfc/interface/interface.cpp ...
+Compiling sfc/system/system.cpp ...
+In file included from ./emulator/emulator.hpp:5,
+                 from ./sfc/sfc.hpp:13,
+                 from sfc/interface/interface.cpp:1:
+../nall/platform.hpp:106:11: warning: 'noinline' redefined
+  106 |   #define noinline   __attribute__((noinline))
+      |           ^~~~~~~~
+In file included from ./gb/Core/gb.h:23,
+                 from ./sfc/sfc.hpp:7:
+./gb/Core/defs.h:34:9: note: this is the location of the previous definition
+   34 | #define noinline __declspec(noinline)
+      |         ^~~~~~~~
+Compiling sfc/controller/controller.cpp ...
+In file included from ./emulator/emulator.hpp:5,
+                 from ./sfc/sfc.hpp:13,
+                 from sfc/system/system.cpp:1:
+../nall/platform.hpp:106:11: warning: 'noinline' redefined
+  106 |   #define noinline   __attribute__((noinline))
+      |           ^~~~~~~~
+In file included from ./gb/Core/gb.h:23,
+                 from ./sfc/sfc.hpp:7:
+./gb/Core/defs.h:34:9: note: this is the location of the previous definition
+   34 | #define noinline __declspec(noinline)
+      |         ^~~~~~~~
+Compiling sfc/cartridge/cartridge.cpp ...
+Compiling sfc/memory/memory.cpp ...
+Compiling sfc/cpu/cpu.cpp ...
+In file included from ./emulator/emulator.hpp:5,
+                 from ./sfc/sfc.hpp:13,
+                 from sfc/controller/controller.cpp:1:
+../nall/platform.hpp:106:11: warning: 'noinline' redefined
+  106 |   #define noinline   __attribute__((noinline))
+      |           ^~~~~~~~
+In file included from ./gb/Core/gb.h:23,
+                 from ./sfc/sfc.hpp:7:
+./gb/Core/defs.h:34:9: note: this is the location of the previous definition
+   34 | #define noinline __declspec(noinline)
+      |         ^~~~~~~~
+In file included from ./emulator/emulator.hpp:5,
+                 from ./sfc/sfc.hpp:13,
+                 from sfc/cartridge/cartridge.cpp:1:
+../nall/platform.hpp:106:11: warning: 'noinline' redefined
+  106 |   #define noinline   __attribute__((noinline))
+      |           ^~~~~~~~
+In file included from ./gb/Core/gb.h:23,
+                 from ./sfc/sfc.hpp:7:
+./gb/Core/defs.h:34:9: note: this is the location of the previous definition
+   34 | #define noinline __declspec(noinline)
+      |         ^~~~~~~~
+In file included from ./emulator/emulator.hpp:5,
+                 from ./sfc/sfc.hpp:13,
+                 from sfc/memory/memory.cpp:1:
+../nall/platform.hpp:106:11: warning: 'noinline' redefined
+  106 |   #define noinline   __attribute__((noinline))
+      |           ^~~~~~~~
+In file included from ./gb/Core/gb.h:23,
+                 from ./sfc/sfc.hpp:7:
+./gb/Core/defs.h:34:9: note: this is the location of the previous definition
+   34 | #define noinline __declspec(noinline)
+      |         ^~~~~~~~
+Compiling sfc/smp/smp.cpp ...
+In file included from ./emulator/emulator.hpp:5,
+                 from ./sfc/sfc.hpp:13,
+                 from sfc/cpu/cpu.cpp:1:
+../nall/platform.hpp:106:11: warning: 'noinline' redefined
+  106 |   #define noinline   __attribute__((noinline))
+      |           ^~~~~~~~
+In file included from ./gb/Core/gb.h:23,
+                 from ./sfc/sfc.hpp:7:
+./gb/Core/defs.h:34:9: note: this is the location of the previous definition
+   34 | #define noinline __declspec(noinline)
+      |         ^~~~~~~~
+Compiling sfc/dsp/dsp.cpp ...
+In file included from ./emulator/emulator.hpp:5,
+                 from ./sfc/sfc.hpp:13,
+                 from sfc/smp/smp.cpp:1:
+../nall/platform.hpp:106:11: warning: 'noinline' redefined
+  106 |   #define noinline   __attribute__((noinline))
+      |           ^~~~~~~~
+In file included from ./gb/Core/gb.h:23,
+                 from ./sfc/sfc.hpp:7:
+./gb/Core/defs.h:34:9: note: this is the location of the previous definition
+   34 | #define noinline __declspec(noinline)
+      |         ^~~~~~~~
+Compiling sfc/ppu/ppu.cpp ...
+In file included from ./emulator/emulator.hpp:5,
+                 from ./sfc/sfc.hpp:13,
+                 from sfc/dsp/dsp.cpp:1:
+../nall/platform.hpp:106:11: warning: 'noinline' redefined
+  106 |   #define noinline   __attribute__((noinline))
+      |           ^~~~~~~~
+In file included from ./gb/Core/gb.h:23,
+                 from ./sfc/sfc.hpp:7:
+./gb/Core/defs.h:34:9: note: this is the location of the previous definition
+   34 | #define noinline __declspec(noinline)
+      |         ^~~~~~~~
+Compiling sfc/ppu-fast/ppu.cpp ...
+In file included from ./emulator/emulator.hpp:5,
+                 from ./sfc/sfc.hpp:13,
+                 from sfc/ppu/ppu.cpp:1:
+../nall/platform.hpp:106:11: warning: 'noinline' redefined
+  106 |   #define noinline   __attribute__((noinline))
+      |           ^~~~~~~~
+In file included from ./gb/Core/gb.h:23,
+                 from ./sfc/sfc.hpp:7:
+./gb/Core/defs.h:34:9: note: this is the location of the previous definition
+   34 | #define noinline __declspec(noinline)
+      |         ^~~~~~~~
+Compiling sfc/expansion/expansion.cpp ...
+Compiling sfc/coprocessor/coprocessor.cpp ...
+In file included from ./emulator/emulator.hpp:5,
+                 from ./sfc/sfc.hpp:13,
+                 from sfc/ppu-fast/ppu.cpp:1:
+../nall/platform.hpp:106:11: warning: 'noinline' redefined
+  106 |   #define noinline   __attribute__((noinline))
+      |           ^~~~~~~~
+In file included from ./gb/Core/gb.h:23,
+                 from ./sfc/sfc.hpp:7:
+./gb/Core/defs.h:34:9: note: this is the location of the previous definition
+   34 | #define noinline __declspec(noinline)
+      |         ^~~~~~~~
+In file included from ./emulator/emulator.hpp:5,
+                 from ./sfc/sfc.hpp:13,
+                 from sfc/expansion/expansion.cpp:1:
+../nall/platform.hpp:106:11: warning: 'noinline' redefined
+  106 |   #define noinline   __attribute__((noinline))
+      |           ^~~~~~~~
+In file included from ./gb/Core/gb.h:23,
+                 from ./sfc/sfc.hpp:7:
+./gb/Core/defs.h:34:9: note: this is the location of the previous definition
+   34 | #define noinline __declspec(noinline)
+      |         ^~~~~~~~
+Compiling sfc/slot/slot.cpp ...
+In file included from ./emulator/emulator.hpp:5,
+                 from ./sfc/sfc.hpp:13,
+                 from ./sfc/coprocessor/icd/icd.cpp:1,
+                 from sfc/coprocessor/coprocessor.cpp:1:
+../nall/platform.hpp:106:11: warning: 'noinline' redefined
+  106 |   #define noinline   __attribute__((noinline))
+      |           ^~~~~~~~
+In file included from ./gb/Core/gb.h:23,
+                 from ./sfc/sfc.hpp:7:
+./gb/Core/defs.h:34:9: note: this is the location of the previous definition
+   34 | #define noinline __declspec(noinline)
+      |         ^~~~~~~~
+Compiling gb/Core/apu.c ...
+In file included from ./emulator/emulator.hpp:5,
+                 from ./sfc/sfc.hpp:13,
+                 from ./sfc/slot/bsmemory/bsmemory.cpp:1,
+                 from sfc/slot/slot.cpp:1:
+../nall/platform.hpp:106:11: warning: 'noinline' redefined
+  106 |   #define noinline   __attribute__((noinline))
+      |           ^~~~~~~~
+In file included from ./gb/Core/gb.h:23,
+                 from ./sfc/sfc.hpp:7:
+./gb/Core/defs.h:34:9: note: this is the location of the previous definition
+   34 | #define noinline __declspec(noinline)
+      |         ^~~~~~~~
+Compiling gb/Core/camera.c ...
+Compiling gb/Core/rumble.c ...
+Compiling gb/Core/display.c ...
+Compiling gb/Core/gb.c ...
+Compiling gb/Core/joypad.c ...
+Compiling gb/Core/mbc.c ...
+Compiling gb/Core/memory.c ...
+Compiling gb/Core/printer.c ...
+Compiling gb/Core/random.c ...
+Compiling gb/Core/rewind.c ...
+Compiling gb/Core/save_state.c ...
+Compiling gb/Core/sgb.c ...
+Compiling gb/Core/sm83_cpu.c ...
+Compiling gb/Core/timing.c ...
+Compiling processor/arm7tdmi/arm7tdmi.cpp ...
+Compiling processor/spc700/spc700.cpp ...
+Compiling processor/wdc65816/wdc65816.cpp ...
+Compiling target-bsnes/bsnes.cpp ...
+Compiling target-bsnes/program/program.cpp ...
+Compiling target-bsnes/input/input.cpp ...
+Compiling target-bsnes/presentation/presentation.cpp ...
+Compiling target-bsnes/settings/settings.cpp ...
+Compiling target-bsnes/tools/tools.cpp ...
+Compiling target-bsnes/resource/resource.cpp ...
+Linking out/bsnes ...
+make: Leaving directory '/e/emuladores/bsnes_source/bsnes'

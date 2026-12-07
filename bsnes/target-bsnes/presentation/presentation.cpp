@@ -15,6 +15,12 @@ auto Presentation::create() -> void {
   unloadGame.setIcon(Icon::Action::Remove).setText(tr("Unload Game")).setEnabled(false).onActivate([&] {
     program.unload();
   });
+  logEnable.setText(tr("Log")).setChecked(settings.general.log).onToggle([&] {
+    settings.general.log = logEnable.checked();
+    settings.save();
+    if(settings.general.log) program.startLog();
+    else program.stopLog();
+  });
   controllerPort1.setIcon(Icon::Device::Joypad).setText(tr("Controller Port 1"));
   controllerPort2.setIcon(Icon::Device::Joypad).setText(tr("Controller Port 2"));
   expansionPort.setIcon(Icon::Device::Storage).setText(tr("Expansion Port"));

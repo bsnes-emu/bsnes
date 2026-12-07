@@ -142,7 +142,7 @@ auto InputSettings::refreshMappings() -> void {
 }
 
 auto InputSettings::assignMapping(TableViewCell cell) -> void {
-  inputManager.poll();  //clear any pending events first
+  inputManager.poll(true);  //clear any pending events immediately, including gamepad buttons
 
   for(auto mapping : mappingList.batched()) {
     refreshMappings();  //clear existing 'assign...' text

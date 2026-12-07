@@ -75,7 +75,7 @@ struct InputManager {
 
   auto initialize() -> void;
   auto bind() -> void;
-  auto poll() -> void;
+  auto poll(bool force = false) -> void;
   auto frame() -> void;
   auto onChange(shared_pointer<HID::Device> device, uint group, uint input, int16_t oldValue, int16_t newValue) -> void;
   auto mapping(uint port, uint device, uint input) -> maybe<InputMapping&>;

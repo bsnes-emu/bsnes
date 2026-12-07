@@ -2,7 +2,7 @@ struct Presentation : Window {
   Application::Namespace tr{"Presentation"};
   auto create() -> void;
 
-  enum : uint { RecentGames = 9, QuickStates = 9 };
+  enum : uint { RecentGames = 30, QuickStates = 9 };
   enum : uint { StatusHeight = 24 };
 
   auto onDrop(vector<string> locations) -> void;
@@ -25,6 +25,7 @@ struct Presentation : Window {
       Menu loadRecentGame{&systemMenu};
       MenuItem resetSystem{&systemMenu};
       MenuItem unloadGame{&systemMenu};
+      MenuCheckItem logEnable{&systemMenu};
       MenuSeparator portSeparator{&systemMenu};
       Menu controllerPort1{&systemMenu};
       Menu controllerPort2{&systemMenu};

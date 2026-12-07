@@ -76,7 +76,7 @@ auto HotkeySettings::refreshMappings() -> void {
 }
 
 auto HotkeySettings::assignMapping(TableViewCell cell) -> void {
-  inputManager.poll();  //clear any pending events first
+  inputManager.poll(true);  //clear any pending events immediately, including gamepad buttons
 
   for(auto mapping : mappingList.batched()) {
     activeMapping = inputManager.hotkeys[mapping.offset()];

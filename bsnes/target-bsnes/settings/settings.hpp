@@ -146,6 +146,7 @@ struct Settings : Markup::Node {
     bool toolTips = true;
     bool crashed = false;
     bool nativeFileDialogs = false;
+    bool log = false;
   } general;
 };
 
@@ -225,7 +226,7 @@ public:
     Label deviceLabel{&selectionLayout, Size{0, 0}};
     ComboButton deviceList{&selectionLayout, Size{~0, 0}};
     Label turboLabel{&selectionLayout, Size{0, 0}};
-    ComboButton turboList{&selectionLayout, Size{0, 0}};
+    ComboButton turboList{&selectionLayout, Size{~0, 0}};
   TableView mappingList{this, Size{~0, ~0}};
   HorizontalLayout controlLayout{this, Size{~0, 0}};
     Button assignMouse1{&controlLayout, Size{100_sx, 0}};

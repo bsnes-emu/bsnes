@@ -17,8 +17,74 @@
 #include "viewport.cpp"
 Program program;
 
+auto Program::startLog() -> void {
+  if(loggingActive) return;
+
+  auto stamp = chrono::local::timeinfo();
+  logLocation = {
+    Path::program(), "log_",
+    pad(stamp.year, 4, '0'), pad(stamp.month, 2, '0'), pad(stamp.day, 2, '0'), '_',
+    pad(stamp.hour, 2, '0'), pad(stamp.minute, 2, '0'), pad(stamp.second, 2, '0'),
+    ".txt"
+  };
+
+  #if defined(PLATFORM_WINDOWS)
+  originalStdoutDescriptor = _dup(_fileno(stdout));
+  originalStderrDescriptor = _dup(_fileno(stderr));
+  logFile = _wfopen(utf16_t(logLocation), L"w");
+  if(!logFile) return;
+  logDescriptor = _fileno(logFile);
+  _dup2(logDescriptor, _fileno(stdout));
+  _dup2(logDescriptor, _fileno(stderr));
+  setvbuf(stdout, nullptr, _IONBF, 0);
+  setvbuf(stderr, nullptr, _IONBF, 0);
+  loggingActive = true;
+  writeLog(string{"[log] started: ", logLocation, "\n"});
+  #else
+  logFile = fopen(logLocation, "w");
+  if(!logFile) return;
+  logDescriptor = fileno(logFile);
+  originalStdoutDescriptor = dup(fileno(stdout));
+  originalStderrDescriptor = dup(fileno(stderr));
+  dup2(logDescriptor, fileno(stdout));
+  dup2(logDescriptor, fileno(stderr));
+  setvbuf(stdout, nullptr, _IONBF, 0);
+  setvbuf(stderr, nullptr, _IONBF, 0);
+  loggingActive = true;
+  writeLog(string{"[log] started: ", logLocation, "\n"});
+  #endif
+}
+
+auto Program::stopLog() -> void {
+  if(!loggingActive) return;
+
+  writeLog(string{"[log] stopped: ", logLocation, "\n"});
+  #if defined(PLATFORM_WINDOWS)
+  _dup2(originalStdoutDescriptor, _fileno(stdout));
+  _dup2(originalStderrDescriptor, _fileno(stderr));
+  fflush(logFile);
+  fclose(logFile);
+  _close(originalStdoutDescriptor);
+  _close(originalStderrDescriptor);
+  #else
+  dup2(originalStdoutDescriptor, fileno(stdout));
+  dup2(originalStderrDescriptor, fileno(stderr));
+  fflush(logFile);
+  fclose(logFile);
+  close(originalStdoutDescriptor);
+  close(originalStderrDescriptor);
+  #endif
+
+  logFile = nullptr;
+  originalStdoutDescriptor = -1;
+  originalStderrDescriptor = -1;
+  logDescriptor = -1;
+  loggingActive = false;
+}
+
 auto Program::create() -> void {
   Emulator::platform = this;
+  if(settings.general.log) startLog();
 
   presentation.create();
   presentation.setVisible();
@@ -140,14 +206,20 @@ auto Program::quit() -> void {
   video.reset();
   audio.reset();
   input.reset();
+  stopLog();
 
   #if defined(PLATFORM_WINDOWS)
-  //in rare cases, when Application::exit() calls exit(0), a crash will occur.
-  //this seems to be due to the internal state of certain ruby drivers.
+  //in rare cases, when Application::exit() calls exit(0), a crash may occur.
   auto processID = GetCurrentProcessId();
   auto handle = OpenProcess(SYNCHRONIZE | PROCESS_TERMINATE, true, processID);
   TerminateProcess(handle, 0);
   #endif
 
   Application::exit();
+}
+
+auto Program::writeLog(string text) -> void {
+  if(!loggingActive || !logFile) return;
+  fwrite(text.data(), 1, text.size(), logFile);
+  fflush(logFile);
 }
