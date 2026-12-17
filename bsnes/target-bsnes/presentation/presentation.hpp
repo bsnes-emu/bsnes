@@ -37,8 +37,9 @@ struct Presentation : Window {
       Menu outputMenu{&settingsMenu};
         MenuRadioItem centerViewport{&outputMenu};
         MenuRadioItem scaleViewport{&outputMenu};
+        MenuRadioItem pixelPerfectViewport{&outputMenu};
         MenuRadioItem stretchViewport{&outputMenu};
-        Group outputGroup{&centerViewport, &scaleViewport, &stretchViewport};
+        Group outputGroup{&centerViewport, &scaleViewport, &pixelPerfectViewport, &stretchViewport};
         MenuSeparator outputSeparator{&outputMenu};
         MenuCheckItem aspectCorrection{&outputMenu};
         MenuCheckItem showOverscanArea{&outputMenu};

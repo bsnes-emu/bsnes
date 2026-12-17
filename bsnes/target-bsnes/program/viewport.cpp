@@ -23,6 +23,20 @@ auto Program::viewportSize(uint& width, uint& height, uint scale) -> void {
     outputHeight = videoHeight * multiplier;
   }
 
+  if(settings.video.output == "Pixel Perfect") {
+    //integer scale on both axes, so every pixel is drawn at the same size.
+    //with aspect correction, the horizontal scale is the closest integer to
+    //8:7 of the vertical one (e.g. 4x5, 7x8), giving the nearest whole-pixel
+    //approximation of the corrected shape.
+    for(uint scaleY = viewportHeight / videoHeight; scaleY; scaleY--) {
+      uint scaleX = settings.video.aspectCorrection ? (scaleY * 8 + 3) / 7 : scaleY;
+      if(256 * scaleX > viewportWidth) continue;
+      outputWidth = 256 * scaleX;
+      outputHeight = videoHeight * scaleY;
+      break;
+    }
+  }
+
   if(settings.video.output == "Stretch") {
     outputWidth = viewportWidth;
     outputHeight = viewportHeight;
