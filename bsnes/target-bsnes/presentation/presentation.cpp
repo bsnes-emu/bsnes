@@ -33,12 +33,17 @@ auto Presentation::create() -> void {
     settings.video.output = "Scale";
     video.clear();
   });
+  pixelPerfectViewport.setText("Pixel Perfect").onActivate([&] {
+    settings.video.output = "Pixel Perfect";
+    video.clear();
+  });
   stretchViewport.setText("Stretch").onActivate([&] {
     settings.video.output = "Stretch";
     video.clear();
   });
   if(settings.video.output == "Center") centerViewport.setChecked();
   if(settings.video.output == "Scale") scaleViewport.setChecked();
+  if(settings.video.output == "Pixel Perfect") pixelPerfectViewport.setChecked();
   if(settings.video.output == "Stretch") stretchViewport.setChecked();
   aspectCorrection.setText("Aspect Correction").setChecked(settings.video.aspectCorrection).onToggle([&] {
     settings.video.aspectCorrection = aspectCorrection.checked();
